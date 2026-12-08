@@ -3,8 +3,46 @@
     <channel>
         <title>Promptr Studio Pro</title>
         <item>
+            <title>6.9</title>
+            <pubDate>Tue, 08 Dec 2026 18:49:50 +0000</pubDate>
+            <sparkle:version>2839</sparkle:version>
+            <sparkle:shortVersionString>6.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.9</h2>
+<p style="font:600 13px -apple-system;margin:0 0 4px">New</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>HappyWan and HappyWan Prime.</b> Video from text, a start frame or references, or edit and extend a video. 2 to 45 seconds, up to 1080p, with or without sound.</li>
+<li><b>Seedance 2.5 in 4K.</b> Generate directly in 4K, or finish a draft in 1080p or 4K from the gallery and the preview.</li>
+</ul>
+<p style="font:600 13px -apple-system;margin:8px 0 4px">Improved</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>Paul stays in your language.</b> Picking one of his suggestions no longer switches the conversation to another language.</li>
+<li><b>Paul everywhere.</b> Open Paul from any screen with ⌘P.</li>
+<li><b>Prices appear instantly.</b> Models and the last confirmed prices are kept on your Mac and stay available if the server is slow.</li>
+<li><b>Refreshed interface.</b> Cleaner composer, fixed mode bar, new icons in the prompt editor and far less on-screen text.</li>
+<li><b>Archive in Finder.</b> Archived files carry the “PROMPTR Archiv” tag and can be found in Finder.</li>
+<li><b>URL references</b> show as a small link icon. Hover it to see the address.</li>
+<li><b>Tidier sidebar.</b> Right-click a folder to create a subfolder.</li>
+</ul>
+<p style="font:600 13px -apple-system;margin:8px 0 4px">Fixed</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>Reuse restores your original references</b> with their real name and preview.</li>
+<li>Many stability and performance improvements.</li>
+</ul>
+<p style="font:13px -apple-system;margin:8px 0 0;color:#888">The 3D Composer is paused for now. It returns together with Nodes and Character Studio in a future update.</p>
+]]></description>
+            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.9-2839.zip" length="206501065" type="application/octet-stream" sparkle:edSignature="dcaOn5BAYOcWJlEX0WRrKoAvaFixJixx0tzO7Wei3A8WSQrkGAxwU45c5ABIPNjOj9MR1iaC4u6OgTqHe0X/Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2839-2006.delta" sparkle:deltaFrom="2006" length="29931014" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+Pv+XDuKvXNdDrKlfFEVoQ9VYi/soncydzgjwtjcKCIQZ7B7sC4s5JtwqA0y0XjQjUwimArR9rbwFpf6w/W9BA=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2839-1936.delta" sparkle:deltaFrom="1936" length="30350918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xBxPsSfZyngpousPmLRfW7w2PwLxRqxJQDVdzrRdfck3rTZxl2NlNYUeBAPRRxSkynF4LB3OvXWOM90S4T+WAg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2839-892.delta" sparkle:deltaFrom="892" length="31173190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="D4aZYHq01xejnqq8edmKSIzaWd8ca6C+O3bBexWr1+hpWnFQbsU20TY+q3anjkGAiEOGEWEc5Oqrdkwqo/ZYBQ=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2839-889.delta" sparkle:deltaFrom="889" length="31168406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FPvz5S6r+LSbFkAW2lnC+INL59IVsMsSiYN733Qo9yI+4Mhi9Jv7yyUpTyXFq391NeDhSh6qMEPp+WhlLIyVDw=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2839-870.delta" sparkle:deltaFrom="870" length="31960710" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xveLm2TPe0R7uZU1OZqeJbaLdOPs27Bc///2IbEmK1Lr1h3QXA3exUXOcJFHIqUBVUW1F+lrKinUqYhTL2OjDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>6.8</title>
-            <pubDate>Thu, 19 Nov 2026 13:36:43 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 18:49:47 +0000</pubDate>
             <sparkle:version>2006</sparkle:version>
             <sparkle:shortVersionString>6.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -26,7 +64,7 @@
         </item>
         <item>
             <title>6.7</title>
-            <pubDate>Thu, 19 Nov 2026 13:36:40 +0000</pubDate>
+            <pubDate>Tue, 08 Dec 2026 18:49:44 +0000</pubDate>
             <sparkle:version>1936</sparkle:version>
             <sparkle:shortVersionString>6.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -48,20 +86,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.7-1936.zip" length="193523064" type="application/octet-stream" sparkle:edSignature="ZMu070hBMLG+4lHvKOl/5ZMnkQI589ygqlRzL5S9uA4998tsrVr+4AwK9N6Q8YkoXvKNDmPWOq5eSN8NpytzDw=="/>
-        </item>
-        <item>
-            <title>6.6</title>
-            <pubDate>Thu, 19 Nov 2026 13:36:40 +0000</pubDate>
-            <sparkle:version>892</sparkle:version>
-            <sparkle:shortVersionString>6.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.6</h2>
-<p style="font:600 13px -apple-system;margin:0 0 4px">New</p>
-<ul style="font:13px -apple-system;margin:0;padding-left:18px">
-<li><b>Seedance 2.5 Flash.</b> ByteDance's fast video model: close to Seedance 2.5 in quality, about twice as fast and cheaper. 480p or 720p, 4 to 30 seconds, with start and end frames or up to ten images, five videos and five audio clips as references.</li>
-</ul>
-]]></description>
-            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.6-892.zip" length="192859747" type="application/octet-stream" sparkle:edSignature="AQjHFmXAGs1616XMl11aVs1JaUMb+NXo0MzrQELhvHiD4hm+kgrKBD7HhUrRm7HcmbMiXp3dkSQ6PZsIIV3lCw=="/>
         </item>
     </channel>
 </rss>

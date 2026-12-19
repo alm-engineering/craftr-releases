@@ -3,8 +3,38 @@
     <channel>
         <title>Promptr Studio Pro</title>
         <item>
+            <title>6.11</title>
+            <pubDate>Sat, 19 Dec 2026 08:49:48 +0000</pubDate>
+            <sparkle:version>2877</sparkle:version>
+            <sparkle:shortVersionString>6.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.11</h2>
+<p style="font:600 13px -apple-system;margin:0 0 4px">New</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>Seedance 2.6.</b> Text, frames and up to 30 image, 10 video and 10 audio references, 4 to 30 seconds from 720p up to 4K, with sound.</li>
+<li><b>Kling 4.5 Preview.</b> Text or start and end frame to video, 3 to 45 seconds. Render a quick 480p draft and finish it in 1080p within one hour.</li>
+<li><b>FLUX 3.1 Video and FLUX 3.1 Video Fast.</b> Text, start frame or up to 8 image, video and audio references, 5 to 20 seconds from HD up to 4K, with sound.</li>
+<li><b>Muse Image 2.</b> Text to image and editing with up to 10 reference images.</li>
+<li><b>Muse Video 2.</b> Text, start frame, image and audio references or video to video, 4 to 30 seconds in 720p with sound.</li>
+</ul>
+<p style="font:600 13px -apple-system;margin:8px 0 4px">Improved</p>
+<ul style="font:13px -apple-system;margin:0;padding-left:18px">
+<li><b>Seedance 2.5 in 4K</b> now costs less than half as much.</li>
+<li><b>HappyWan</b> now adapts reference and edit videos automatically: frame rate, size and very short clips no longer cause errors.</li>
+</ul>
+]]></description>
+            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.11-2877.zip" length="208825786" type="application/octet-stream" sparkle:edSignature="vZqnwnMZSVS+GJJlq79pEGRtCege91ItmOoBPPHjO334bUZm+ExjPe+CKSL9zEXipDkemv11HGbslVtl2Vt1CA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2861.delta" sparkle:deltaFrom="2861" length="10142454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ep2GnVFownKbsTtKjXTJisyN0apyzYU8LvUf6pnIzP0Vc8k6MFP1U57RpnqR2sl3TRp8VL5RuyxfsIAX0P+hAw=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2856.delta" sparkle:deltaFrom="2856" length="10840378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vFyvsMK4X9lw3uvn47eZDNvoHozH7keK7X5McoNALY7TogIEih5/a4JVsa5YhPrRQvpnumtYYVulfpb41OHuAg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2842.delta" sparkle:deltaFrom="2842" length="13238914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="arzd9/LHrKNVdFjB3kDivxS+Rk83g06GFcUgorampQRNxB+DV9zf4WpId6RpW0qoEN5dmrU9GeS1786WyV/+Bg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2839.delta" sparkle:deltaFrom="2839" length="13596314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dIMPCcDyGgky5+2VBMPa7AsUZnFfrB3dawj5kcmELonrJMswO+Eqw9XQVnK7pEZEojtvPJMHxQfHMkulgUBtBg=="/>
+                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2877-2006.delta" sparkle:deltaFrom="2006" length="32408254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VHNto66Y1qmjg6ta4nFav4hGcN9lRS2q5ImwpZxP1BQqcpyRaYtc9jAo/ZUxozfC7lwMrMBvnBnp6PXy6D+WBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>6.10.1</title>
-            <pubDate>Mon, 14 Dec 2026 08:01:28 +0000</pubDate>
+            <pubDate>Sat, 19 Dec 2026 08:49:46 +0000</pubDate>
             <sparkle:version>2861</sparkle:version>
             <sparkle:shortVersionString>6.10.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -19,17 +49,10 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.10.1-2861.zip" length="208479798" type="application/octet-stream" sparkle:edSignature="wZr7dTtPYRFelhG4ubNwKvF8/81nH2Oafpz9ZUEpAgxS9lJM1hfDvdP3zzJ9iNf1KcbEHk09gEca8qUM1Vn8Bw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2861-2856.delta" sparkle:deltaFrom="2856" length="9368194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KBL43ysGv+Oaxzj1Zrs2eFKIZeunVgsyi7u48Cl2iLJbVvYhhc0rRPcvbEqx2ltHFMgW9tLLZhS05nIexpHsCg=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2861-2842.delta" sparkle:deltaFrom="2842" length="12775638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="b/hkQSwmnpvtotbi20Ne30P47gZUb2igr8tStls8/JeHFlc2trSEOb1RxiuDz47T1+gyp8pN+Qr0mQWs72zLDQ=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2861-2839.delta" sparkle:deltaFrom="2839" length="13251490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Vlupbx4+q+Sx0/dE+6Dfin8otQHthEQ2UCnJ70DeKb0ghNNcD++Uw8rAFD35pXSSbSPWg8uqRlUa9dioB6EQCA=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2861-2006.delta" sparkle:deltaFrom="2006" length="32099766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xGlPgFPPQSZ1oOqnLRlzW5xLaw6UPp6K+yZCpl+kCb3Cx4V8c8M/gZiARm07/GFP83ZlnYPFLI9mL63bMaoiBw=="/>
-                <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro2861-1936.delta" sparkle:deltaFrom="1936" length="32623890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NyuoWZPprCek0DGVSoBRylsqv5d8OpDXyq+f0vTiPjpYGJEIvzQCl9cHAwE4lw9rhQUWsLVEjF53PzXl9tSiCg=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>6.10</title>
-            <pubDate>Mon, 14 Dec 2026 08:01:25 +0000</pubDate>
+            <pubDate>Sat, 19 Dec 2026 08:49:42 +0000</pubDate>
             <sparkle:version>2856</sparkle:version>
             <sparkle:shortVersionString>6.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
@@ -51,22 +74,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.10-2856.zip" length="208374515" type="application/octet-stream" sparkle:edSignature="PhQZ6CZeGl/3oU8eg0lGc1tETdaNZ4rO7HQu3ET0TSjbcnGtBuH1XLOY7Z4WiEIJ86V+x2nGYbGEs6CMui2mCA=="/>
-        </item>
-        <item>
-            <title>6.9.1</title>
-            <pubDate>Mon, 14 Dec 2026 08:01:23 +0000</pubDate>
-            <sparkle:version>2842</sparkle:version>
-            <sparkle:shortVersionString>6.9.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h2 style="font:600 15px -apple-system;margin:0 0 6px">Promptr Studio Pro 6.9.1</h2>
-<p style="font:600 13px -apple-system;margin:0 0 4px">New</p>
-<ul style="font:13px -apple-system;margin:0;padding-left:18px">
-<li><b>Smooth, built in.</b> We love HappyWan, so we made it even better. Turn on Smooth in the composer and every HappyWan clip arrives without stutter, or right-click any video in your gallery to smooth it afterwards. Duplicate frames are replaced with real in-between frames, entirely on your Mac and at no extra cost. Your original always stays untouched.</li>
-<li><b>A first.</b> Promptr Studio Pro is the first AI video platform with frame smoothing built right into the workflow.</li>
-</ul>
-<p style="font:13px -apple-system;margin:8px 0 0;color:#888">Smooth requires a Mac with Apple silicon and macOS 15.4 or later.</p>
-]]></description>
-            <enclosure url="https://nxhbdyouzaznncshvvec.supabase.co/storage/v1/object/public/updates/Promptr-Studio-Pro-6.9.1-2842.zip" length="206732508" type="application/octet-stream" sparkle:edSignature="vr/EwTZ4hmQvuOsYJ02FFIlcEYtK/Rva5TzoXOs5+bB3Oa/jRLbZkEuJksQ7wyUsPYo8eNzLU4VVd2KV4BauCw=="/>
         </item>
     </channel>
 </rss>
